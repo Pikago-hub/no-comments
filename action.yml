@@ -1,0 +1,26 @@
+name: no-comments
+description: Fail a pull request that adds code comments to a repository that has opted in with .no-comments.json.
+branding:
+  icon: slash
+  color: gray-dark
+inputs:
+  base:
+    description: Git ref or SHA the change is compared against. Defaults to the pull request's base, the merge group's base, or the commit before a push.
+    required: false
+    default: ""
+runs:
+  using: composite
+  steps:
+    - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+      with:
+        bun-version-file: ${{ github.action_path }}/package.json
+    - shell: bash
+      run: |
+        if [ "$(git rev-parse --is-shallow-repository)" = "true" ]; then
+          git fetch --no-tags --quiet --unshallow
+        fi
+    - shell: bash
+      env:
+        NO_COMMENTS_BASE: ${{ inputs.base || github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.event.before }}
+        NO_COMMENTS_HEAD: ${{ github.event.pull_request.head.sha || github.event.merge_group.head_sha || github.sha }}
+      run: bun "$GITHUB_ACTION_PATH/dist/no-comments.js" gate --base "$NO_COMMENTS_BASE" --head "$NO_COMMENTS_HEAD"

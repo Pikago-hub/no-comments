@@ -1,0 +1,17 @@
+{
+  "name": "no-comments",
+  "description": "Keeps AI coding agents from writing code comments in repos that opt in: refuses any edit that adds a comment, and checks what each turn wrote before it can end.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Pikago-hub"
+  },
+  "homepage": "https://github.com/Pikago-hub/no-comments",
+  "repository": "https://github.com/Pikago-hub/no-comments",
+  "keywords": [
+    "comments",
+    "code-quality",
+    "hooks",
+    "guard"
+  ]
+}

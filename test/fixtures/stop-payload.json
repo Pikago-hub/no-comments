@@ -1,0 +1,16 @@
+{
+  "session_id": "recorded-session-id",
+  "transcript_path": "<ROOT>/transcript.jsonl",
+  "cwd": "<ROOT>",
+  "scratchpad_dir": "<ROOT>/.scratchpad",
+  "prompt_id": "recorded-prompt-id",
+  "permission_mode": "default",
+  "effort": {
+    "level": "medium"
+  },
+  "hook_event_name": "Stop",
+  "stop_hook_active": false,
+  "last_assistant_message": "done",
+  "background_tasks": [],
+  "session_crons": []
+}

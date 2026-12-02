@@ -1,0 +1,18 @@
+{
+  "session_id": "recorded-session-id",
+  "transcript_path": "<ROOT>/transcript.jsonl",
+  "cwd": "<ROOT>",
+  "scratchpad_dir": "<ROOT>/.scratchpad",
+  "prompt_id": "recorded-prompt-id",
+  "permission_mode": "bypassPermissions",
+  "effort": {
+    "level": "medium"
+  },
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Write",
+  "tool_input": {
+    "file_path": "<ROOT>/notes.ts",
+    "content": "export const a = 1;\n"
+  },
+  "tool_use_id": "recorded-tool-use-id"
+}

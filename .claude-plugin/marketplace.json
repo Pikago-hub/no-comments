@@ -1,0 +1,14 @@
+{
+  "name": "no-comments",
+  "description": "no-comments: keep AI coding agents from writing code comments in repos that opt in.",
+  "owner": {
+    "name": "Pikago-hub"
+  },
+  "plugins": [
+    {
+      "name": "no-comments",
+      "source": "./",
+      "description": "Keeps AI coding agents from writing code comments in repos that opt in."
+    }
+  ]
+}

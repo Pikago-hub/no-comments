@@ -1,0 +1,20 @@
+{
+  "session_id": "recorded-session-id",
+  "transcript_path": "<ROOT>/transcript.jsonl",
+  "cwd": "<ROOT>",
+  "scratchpad_dir": "<ROOT>/.scratchpad",
+  "prompt_id": "recorded-prompt-id",
+  "permission_mode": "bypassPermissions",
+  "effort": {
+    "level": "medium"
+  },
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "<ROOT>/notes.ts",
+    "old_string": "a = 1",
+    "new_string": "a = 2",
+    "replace_all": false
+  },
+  "tool_use_id": "recorded-tool-use-id"
+}
