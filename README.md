@@ -42,7 +42,7 @@ In the repo, ask Claude Code to run:
 
 It opens one pull request with:
 
-- `.no-comments.json` in Diff mode, listing the repo's Exempt files;
+- `.no-comments.json` in Diff mode, listing the repo's Exempt files and its own Tool directives, such as a guard test's escape hatch;
 - `.github/workflows/no-comments.yml`, which runs the Gate pinned to the commit of the latest release;
 - the Rule in `AGENTS.md` and in the repo's other agent instruction files, such as `CLAUDE.md`.
 
